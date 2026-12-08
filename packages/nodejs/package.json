@@ -37,7 +37,7 @@
     "@metamask/oxlint-config": "^0.2.0",
     "eslint-plugin-n": "^18.3.0",
     "oxlint": "^1.82.0",
-    "vitest": "^2.1.9"
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "@metamask/oxlint-config": "^0.2.0",
